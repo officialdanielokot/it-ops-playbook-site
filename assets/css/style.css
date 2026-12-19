@@ -305,7 +305,7 @@ main { padding: 72px 0; }
 .footer-links { display: flex; gap: 16px; }
 
 /* RESPONSIVE + MOBILE NAV */
-@media (max-width: 900px) {
+@media (max-width: 1180px) {
   .header-inner { min-height: 60px; }
 
   .logo { max-height: 44px; }
@@ -363,3 +363,26 @@ main { padding: 72px 0; }
   .section { padding: 56px 0; }
   .hero-subtitle { margin-bottom: 18px; }
 }
+
+/* CITMA assessment feature and landing page */
+.nav a[aria-current="page"] { font-weight: 600; }
+.assessment-feature { padding-top: 8px; }
+.assessment-callout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; padding: clamp(24px, 4vw, 40px); border: 1px solid var(--border); border-radius: 20px; background: var(--panel); align-items: center; }
+.assessment-callout h2 { font-size: clamp(26px, 4vw, 36px); margin: 8px 0 12px; }
+.assessment-callout p, .assessment-landing .section p { font-size: 16px; }
+.assessment-kicker { font-size: 14px !important; font-weight: 600; color: var(--primary) !important; margin: 0 0 12px; }
+.assessment-facts { display: grid; gap: 12px; }
+.assessment-facts div { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.assessment-facts strong, .assessment-facts span { display: block; }
+.assessment-facts strong { font-size: 20px; font-weight: 500; }
+.assessment-facts span { color: var(--text-muted); font-size: 14px; }
+.assessment-landing .hero { padding-bottom: 36px; }
+.assessment-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.assessment-card { border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+.assessment-card h3 { margin: 0 0 10px; font-size: 18px; font-weight: 600; }
+.assessment-card p { margin: 0 0 16px; }
+.assessment-steps { padding-left: 22px; color: var(--text-muted); }
+.assessment-steps li { padding-left: 5px; margin-bottom: 16px; }
+.assessment-inline-link { color: #005fbf; text-decoration: underline; }
+@media (max-width: 720px) { .assessment-callout, .assessment-grid { grid-template-columns: 1fr; } }
+@media (max-width: 380px) { .brand-center { font-size: 9px; letter-spacing: .06em; } }
