@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Maturity Assessment (CITMA) | Cognito Technologies</title>
+    <meta name="description" content="Assess your IT operations, cybersecurity, governance and continuity across 26 core domains. Receive a personalised executive maturity report from Cognito Technologies.">
+    <link rel="canonical" href="https://www.cognitoit.com/it-assessment.html">
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo-light.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-shell">
+        <div class="header-inner">
+          <a class="logo" href="index.html">
+            <img src="assets/images/logo-light.png" alt="Cognito IT" />
+          </a>
+
+          <div class="brand-center">COGNITO TECHNOLOGIES</div>
+
+          <button
+            class="nav-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            type="button"
+          >
+            ☰
+          </button>
+
+          <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="it-assessment.html" aria-current="page">IT Assessment</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="assessment-landing">
+      <section class="hero">
+        <div class="container">
+          <p class="assessment-kicker">Cognito IT Maturity Assessment · CITMA</p>
+          <h1 class="hero-title">Understand your IT maturity.</h1>
+          <p class="hero-subtitle">Get a clearer view of your organisation’s IT operations, cybersecurity, governance and business continuity — wherever your technology is managed.</p>
+          <div class="btn-row"><a class="btn btn-primary" href="https://assessment.cognitoit.com/">Start the assessment</a></div>
+          <p class="hero-microcopy">Allow approximately 30 minutes. Receive your personalised executive report on submission.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>What CITMA covers</h2>
+          <div class="assessment-grid">
+            <article class="assessment-card"><h3>IT operations &amp; governance</h3><p>Review 26 core domains, including ownership, service management, documentation and supplier oversight.</p></article>
+            <article class="assessment-card"><h3>Cybersecurity &amp; continuity</h3><p>Explore identity, endpoints, backups, incident readiness and the security posture of your technology platforms.</p></article>
+            <article class="assessment-card"><h3>Technology &amp; business context</h3><p>Tailored questions cover cloud, legacy systems, integrations, IT expenditure, AI usage and continuity of critical services.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div>
+            <h2>What happens next?</h2>
+            <ol class="assessment-steps">
+              <li><strong>Complete the questionnaire.</strong> Answer based on your organisation’s current practices. Choose unsure when you cannot verify an answer.</li>
+              <li><strong>Review your results.</strong> See your maturity rating, coverage and areas requiring further investigation.</li>
+              <li><strong>Discuss your priorities.</strong> Choose a consultation time to explore practical remediation and improvement options with Cognito.</li>
+            </ol>
+          </div>
+          <aside class="assessment-card">
+            <h3>Independent, practical guidance</h3>
+            <p>CITMA is a self-reported starting point, not an audit, formal certification or guarantee of security. Cognito works alongside your existing IT team or provider to validate findings and develop an appropriate roadmap.</p>
+            <p>Do not enter passwords, credentials, customer data or confidential system identifiers. Read our <a class="assessment-inline-link" href="privacy.html">Privacy Policy</a> before submitting.</p>
+            <a href="https://assessment.cognitoit.com/" class="btn btn-primary">Start the assessment</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© COGNITO IT PTY LTD</div>
+        <div class="footer-links">
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const btn = document.querySelector(".nav-toggle");
+        const nav = document.querySelector(".nav");
+        if (!btn || !nav) return;
+
+        btn.addEventListener("click", () => {
+          const open = nav.classList.toggle("is-open");
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      });
+    </script>
+  </body>
+</html>
